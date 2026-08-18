@@ -1,144 +1,50 @@
-# 📌 Sarase
+# Proyecto: Sarase
 
-> ⚠️ Estado: **EN DESARROLLO** — Versión académica
+Aplicación web informativa orientada a la atención médica y de salud para poblaciones vulnerables, en el marco de las ciudades inteligentes. Simula los servicios remotos y presenciales de una app real pensada para atender emergencias de forma clara, rápida y eficiente.
 
-Aplicación web informativa que representa una solución digital orientada a la atención médica y de salud para poblaciones vulnerables, en el marco de las **ciudades inteligentes**. Simula los servicios remotos y presenciales de una app real pensada para atender emergencias de forma clara, rápida y eficiente.
+## Autores
 
----
-
-## 👥 Autores
-JENNIFER XIOMARA BARAJAS OLIVEROS y OSWALDO CASTILLO NAVETTY
-- CRISTIAN FELIPE CASTILLO GUARDIA → [cristian.castillo-g@mail.escuelaing.edu.co](mailto:cristian.castillo-g@mail.escuelaing.edu.co)
-- DIEGO ALEJANDRO MONTES BONILLA → [diego.montes-b@mail.escuelaing.edu.co](mailto:diego.montes-b@mail.escuelaing.edu.co)
-- JUAN MANUEL CASTILLO CORREDOR → [juan.ccorredor@mail.escuelaing.edu.co](mailto:juan.ccorredor@mail.escuelaing.edu.co)
-- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JSGC-ECI) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)
-
-Introducción a Ingeniería de Sistemas (ISIS INSI – 2)   
-Decanatura Ingeniería de Sistemas    
-Ingeniería de Sistemas    
-Escuela Colombiana de Ingeniería Julio Garavito    
+Jennifer Xiomara Barajas Oliveros, Oswaldo Castillo Navetty, Cristian Felipe Castillo Guardia, Diego Alejandro Montes Bonilla, Juan Manuel Castillo Corredor y Juan Sebastián Guayazán Clavijo
+Introducción a Ingeniería de Sistemas (ISIS INSI – 2)
+Decanatura Ingeniería de Sistemas
+Ingeniería de Sistemas
+Escuela Colombiana de Ingeniería Julio Garavito
 2022-1
 
----
+## Estructura del proyecto
 
-## 🧠 Índice
-
-* 📌 [Nombre del Proyecto](#-sarase)
-* 🚀 [Características](#-características)
-* ⚙️ [Tecnologías](#️-tecnologías)
-* 📦 [Instalación](#-instalación-y-requisitos)
-* ▶️ [Uso](#️-uso)
-* 🧪 [Pruebas](#-pruebas)
-* 📁 [Estructura del Proyecto](#-estructura-del-proyecto)
-* 📌 [TODOs / Funcionalidades Futuras](#-todos--funcionalidades-futuras)
-* 📊 [Estadísticas del Repositorio](#-estadísticas-del-repositorio)
-* 📄 [Licencia](#-licencia)
-
----
-
-## 🚀 Características
-
-* ✅ Página web que representa los servicios de una app médica real
-* ✅ Enfoque social orientado a poblaciones vulnerables
-* ✅ Acceso claro a información sobre salud y atención de emergencias
-* ✅ Diseño responsivo y accesible (Nicepage)
-* ✅ Proyecto académico con base en principios de ingeniería de sistemas
-
----
-
-## ⚙️ Tecnologías
-
-* Lenguajes: `HTML5`, `CSS3`, `JavaScript`
-* Herramientas: `Nicepage`, `jQuery`
-* Estilo visual: Diseño modular, secciones informativas
-* No requiere backend ni base de datos (versión estática)
-
----
-
-## 📦 Instalación y Requisitos
-
-### Clonar el repositorio
-
-```bash
-git clone https://github.com/JSGC-ECI/Sarase-INSI.git
+```
+Sarase-INSI/
+├── Casa.html / Casa.css                    # Página principal
+├── Servicios.html / Servicios.css          # Servicios ofrecidos
+├── Sobre-nosotros.html / Sobre-nosotros.css
+├── Testimonios.html / Testimonios.css
+├── Descarga.html / Descarga.css
+├── jquery.js / nicepage.js / nicepage.css  # Librerías de la plantilla base
+└── images/
 ```
 
-### Requisitos
-
-* Navegador actualizado (Chrome, Firefox, Edge)
-* Conexión a internet para visualizar recursos externos (si los hay)
-
----
-
-## ▶️ Uso
-
-1. Descarga o clona el repositorio.
-2. Abre el archivo `Casa.html` con tu navegador preferido.
-3. Navega por las diferentes secciones.
-
-> \[!NOTE]
-> Este sitio no tiene funcionalidad de backend ni formularios activos: es una demostración visual del sistema real.
-
-> \[!TIP]
-> Ideal para presentaciones académicas o demos de diseño de soluciones inteligentes.
-
----
-
-## 🧪 Pruebas
-
-Al ser una aplicación estática sin lógica de backend, no se requieren pruebas unitarias. Las pruebas funcionales se hacen directamente navegando entre las páginas y evaluando diseño, usabilidad y flujo de navegación.
-
----
-
-## 📁 Estructura del Proyecto
+## Cómo ejecutar
 
 ```bash
-📦 Sarase-INSI
- ┣ 📂 images/                     # Imágenes utilizadas en el sitio
- ┣ 📜 Casa.css
- ┣ 📜 Casa.html
- ┣ 📜 Descarga.css
- ┣ 📜 Descarga.html
- ┣ 📜 Servicios.css
- ┣ 📜 Servicios.html
- ┣ 📜 Sobre-nosotros.css
- ┣ 📜 Sobre-nosotros.html
- ┣ 📜 Testimonios.css
- ┣ 📜 Testimonios.html
- ┣ 📜 jquery.js
- ┣ 📜 nicepage.css
- ┗ 📜 nicepage.js
+git clone https://github.com/JuanGuayazanC/Sarase-INSI.git
+cd Sarase-INSI
 ```
 
----
+Abre `Casa.html` con cualquier navegador. Sitio estático (HTML5/CSS3/JavaScript), sin backend ni base de datos — no requiere instalar dependencias.
 
-## 📌 TODOs / Funcionalidades Futuras
+## Contexto y conceptos clave
 
-* [ ] Integrar formulario de contacto funcional
-* [ ] Versión responsiva optimizada para dispositivos móviles
-* [ ] Implementación de backend con autenticación
-* [ ] Servicios en tiempo real (geolocalización, chat médico)
-* [ ] Integración con bases de datos para seguimiento de usuarios
+### Resumen del proyecto
 
----
+Sarase representa la solución digital de una app de atención médica remota y presencial dirigida a poblaciones vulnerables, dentro del marco temático de ciudades inteligentes visto en el curso. El sitio documenta los servicios, el equipo y el enfoque social del proyecto mediante páginas informativas de navegación estática.
 
-## 📊 Estadísticas del Repositorio
+### Conceptos clave
 
-![Lenguaje principal](https://img.shields.io/github/languages/top/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Tamaño del repositorio](https://img.shields.io/github/repo-size/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Stars](https://img.shields.io/github/stars/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Forks](https://img.shields.io/github/forks/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Issues abiertas](https://img.shields.io/github/issues/JSGC-ECI/Sarase-INSI?style=flat-square)
+- Ciudades inteligentes: aplicación de la tecnología a servicios sociales (salud, emergencias).
+- Diseño web estático con HTML5/CSS3 y una plantilla base (Nicepage).
+- Trabajo en equipo y presentación de una solución de ingeniería a un problema social.
 
----
+### Resultados
 
-## 📄 Licencia
-
-Este proyecto está licenciado bajo propósitos **académicos y educativos**.
-Consulta el archivo [LICENSE](./LICENSE) para más detalles.
-
-### Créditos
-
-Plantillas web proporcionadas por [Nicepage](https://nicepage.com/html-templates).
-
----
+Sitio estático navegable con las secciones de servicios, equipo, testimonios y descarga, como demostración visual del sistema propuesto (sin lógica de backend).
