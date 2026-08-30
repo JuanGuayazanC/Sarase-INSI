@@ -11,7 +11,7 @@ JENNIFER XIOMARA BARAJAS OLIVEROS y OSWALDO CASTILLO NAVETTY
 - CRISTIAN FELIPE CASTILLO GUARDIA → [cristian.castillo-g@mail.escuelaing.edu.co](mailto:cristian.castillo-g@mail.escuelaing.edu.co)
 - DIEGO ALEJANDRO MONTES BONILLA → [diego.montes-b@mail.escuelaing.edu.co](mailto:diego.montes-b@mail.escuelaing.edu.co)
 - JUAN MANUEL CASTILLO CORREDOR → [juan.ccorredor@mail.escuelaing.edu.co](mailto:juan.ccorredor@mail.escuelaing.edu.co)
-- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JSGC-ECI) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)
+- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)
 
 Introducción a Ingeniería de Sistemas (ISIS INSI – 2)   
 Decanatura Ingeniería de Sistemas    
@@ -60,7 +60,7 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/JSGC-ECI/Sarase-INSI.git
+git clone https://github.com/JuanGuayazanC/Sarase-INSI.git
 ```
 
 ### Requisitos
@@ -124,11 +124,11 @@ Al ser una aplicación estática sin lógica de backend, no se requieren pruebas
 
 ## 📊 Estadísticas del Repositorio
 
-![Lenguaje principal](https://img.shields.io/github/languages/top/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Tamaño del repositorio](https://img.shields.io/github/repo-size/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Stars](https://img.shields.io/github/stars/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Forks](https://img.shields.io/github/forks/JSGC-ECI/Sarase-INSI?style=flat-square)
-![Issues abiertas](https://img.shields.io/github/issues/JSGC-ECI/Sarase-INSI?style=flat-square)
+![Lenguaje principal](https://img.shields.io/github/languages/top/JuanGuayazanC/Sarase-INSI?style=flat-square)
+![Tamaño del repositorio](https://img.shields.io/github/repo-size/JuanGuayazanC/Sarase-INSI?style=flat-square)
+![Stars](https://img.shields.io/github/stars/JuanGuayazanC/Sarase-INSI?style=flat-square)
+![Forks](https://img.shields.io/github/forks/JuanGuayazanC/Sarase-INSI?style=flat-square)
+![Issues abiertas](https://img.shields.io/github/issues/JuanGuayazanC/Sarase-INSI?style=flat-square)
 
 ---
 
