@@ -92,22 +92,18 @@ Al ser una aplicación estática sin lógica de backend, no se requieren pruebas
 
 ## 📁 Estructura del Proyecto
 
-```bash
-📦 Sarase-INSI
- ┣ 📂 images/                     # Imágenes utilizadas en el sitio
- ┣ 📜 Casa.css
- ┣ 📜 Casa.html
- ┣ 📜 Descarga.css
- ┣ 📜 Descarga.html
- ┣ 📜 Servicios.css
- ┣ 📜 Servicios.html
- ┣ 📜 Sobre-nosotros.css
- ┣ 📜 Sobre-nosotros.html
- ┣ 📜 Testimonios.css
- ┣ 📜 Testimonios.html
- ┣ 📜 jquery.js
- ┣ 📜 nicepage.css
- ┗ 📜 nicepage.js
+```
+Sarase-INSI/
+├── Casa.html              ← página de inicio
+├── Descarga.html
+├── Servicios.html
+├── Sobre-nosotros.html
+├── Testimonios.html
+├── css/                   ← estilos por página y nicepage.css
+├── js/                    ← jquery.js y nicepage.js
+├── images/
+├── README.md
+└── LICENSE
 ```
 
 ---
