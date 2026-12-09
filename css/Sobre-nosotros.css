@@ -35,7 +35,7 @@
 
 .u-section-1 .u-image-1 {
   min-height: 655px;
-  background-image: url("images/WhatsAppImage2022-04-15at7.39.06PM.jpeg");
+  background-image: url("../images/WhatsAppImage2022-04-15at7.39.06PM.jpeg");
   background-position: 50% 50%;
 }
 
@@ -132,7 +132,7 @@
 .u-section-2 .u-image-1 {
   height: 213px;
   width: 213px;
-  background-image: url("images/DiegoM.jpeg");  
+  background-image: url("../images/DiegoM.jpeg");  
   background-position: 50% 50%;
   margin: 0 auto;
 }
@@ -164,7 +164,7 @@
 .u-section-2 .u-image-2 {
   height: 213px;
   width: 213px;
-background-image: url("images/JuanM.jpeg");;
+background-image: url("../images/JuanM.jpeg");;
   background-position: 50% 50%;
   margin: 0 auto;
 }
@@ -196,7 +196,7 @@ background-image: url("images/JuanM.jpeg");;
 .u-section-2 .u-image-3 {
   height: 213px;
   width: 213px;
-  background-image: url("images/87.jpg");
+  background-image: url("../images/87.jpg");
   background-position: 50% 50%;
   margin: 0 auto;
 }
@@ -365,7 +365,7 @@ background-image: url("images/JuanM.jpeg");;
 
 .u-section-3 .u-image-1 {
   min-height: 572px;
-  background-image: linear-gradient(0deg, rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url("images/escuela-ingenieria1.png");
+  background-image: linear-gradient(0deg, rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url("../images/escuela-ingenieria1.png");
   background-position: 50% 50%;
 }
 
@@ -391,7 +391,7 @@ background-image: url("images/JuanM.jpeg");;
 
 .u-section-3 .u-image-2 {
   min-height: 572px;
-  background-image: linear-gradient(0deg, rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url("images/10954980_559163027520504_4747432706088204894_n.jpg");
+  background-image: linear-gradient(0deg, rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url("../images/10954980_559163027520504_4747432706088204894_n.jpg");
   background-position: 50% 50%;
 }
 
