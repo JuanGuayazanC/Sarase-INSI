@@ -8,10 +8,10 @@ Aplicación web informativa que representa una solución digital orientada a la 
 
 ## 👥 Autores
 JENNIFER XIOMARA BARAJAS OLIVEROS y OSWALDO CASTILLO NAVETTY  
-- JUAN MANUEL CASTILLO CORREDOR → [juan.ccorredor@mail.escuelaing.edu.co](mailto:juan.ccorredor@mail.escuelaing.edu.co)  
-- CRISTIAN FELIPE CASTILLO GUARDIA → [cristian.castillo-g@mail.escuelaing.edu.co](mailto:cristian.castillo-g@mail.escuelaing.edu.co)  
-- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
-- DIEGO ALEJANDRO MONTES BONILLA → [diego.montes-b@mail.escuelaing.edu.co](mailto:diego.montes-b@mail.escuelaing.edu.co)  
+- JUAN MANUEL CASTILLO CORREDOR  
+- CRISTIAN FELIPE CASTILLO GUARDIA  
+- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
+- DIEGO ALEJANDRO MONTES BONILLA  
 
 Introducción a Ingeniería de Sistemas (INSI – 2)  
 Decanatura Ingeniería de Sistemas (ISIS)  
