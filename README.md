@@ -13,8 +13,8 @@ JENNIFER XIOMARA BARAJAS OLIVEROS y OSWALDO CASTILLO NAVETTY
 - [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
 - DIEGO ALEJANDRO MONTES BONILLA → [diego.montes-b@mail.escuelaing.edu.co](mailto:diego.montes-b@mail.escuelaing.edu.co)  
 
-Introducción a Ingeniería de Sistemas (ISIS INSI – 2)  
-Decanatura Ingeniería de Sistemas  
+Introducción a Ingeniería de Sistemas (INSI – 2)  
+Decanatura Ingeniería de Sistemas (ISIS)  
 Ingeniería de Sistemas  
 Escuela Colombiana de Ingeniería Julio Garavito  
 2022-1  
