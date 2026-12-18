@@ -12,7 +12,7 @@ El proyecto del curso pedía proponer, en equipo, una solución tecnológica con
 
 Sarase es una aplicación pensada para atender emergencias y servicios de salud de forma remota y presencial. El sitio la presenta en cinco páginas:
 
-- **Casa:** la propuesta y el modelo Canvas.
+- **Inicio:** la propuesta y el modelo Canvas.
 - **Sobre nosotros:** qué es Sarase y quiénes la proponen.
 - **Servicios:** emergencias, atención personalizada (chat de voz con un centro de salud y chat de texto), medicamentos, bienestar y una tienda de dispositivos.
 - **Descarga:** una versión para usuarios y otra para centros y personal de salud.
@@ -30,14 +30,17 @@ Sarase es una aplicación pensada para atender emergencias y servicios de salud 
 
 ```
 Sarase-INSI/
-├── Casa.html             ← página de inicio
-├── Sobre-nosotros.html
-├── Servicios.html
-├── Descarga.html
-├── Testimonios.html
-├── css/                  ← un estilo por página y nicepage.css
-├── js/                   ← jquery.js y nicepage.js
-├── images/
+├── index.html                  ← inicio: la propuesta y el modelo Canvas
+├── pages/
+│   ├── sobre-nosotros.html
+│   ├── servicios.html
+│   ├── descarga.html
+│   └── testimonios.html
+├── assets/
+│   ├── css/                    ← un estilo por página
+│   ├── images/
+│   └── vendor/                 ← nicepage.css, nicepage.js y jquery.js
+├── .gitignore
 └── LICENSE
 ```
 
@@ -52,7 +55,7 @@ git clone https://github.com/JuanGuayazanC/Sarase-INSI.git
 cd Sarase-INSI
 ```
 
-Abre `Casa.html` en el navegador y recorre las secciones desde el menú.
+Abre `index.html` en el navegador y recorre las secciones desde el menú.
 
 ## Cómo se usa
 
@@ -65,7 +68,7 @@ El repositorio no incluye pruebas; el sitio se revisa navegando entre las págin
 ## Estado y limitaciones conocidas
 
 - La aplicación quedó como prototipo navegable en Marvel, sin funcionalidad real.
-- El diseño parte de plantillas de Nicepage, de donde vienen `nicepage.css` y `nicepage.js`.
+- El diseño parte de plantillas de Nicepage, de donde vienen los archivos de `assets/vendor/`.
 
 ## Autores
 
